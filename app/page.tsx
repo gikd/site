@@ -41,7 +41,7 @@ const channelCards = [
     title: "Brand",
     heading: "Sharp, Quiet, Precise",
     description:
-      "자극적인 과장 대신 선명한 해석으로 남는 채널. 그래서 사이트도 검정과 흰색 중심의 에디토리얼 톤으로 재구성했습니다.",
+      "자극적인 과장 대신 선명한 해석으로 남는 채널. 그래서 사이트도 크림 바탕에 딥그린을 얹은 에디토리얼 톤으로 재구성했습니다.",
     href: "https://github.com/gikd/site",
     cta: "사이트 구조 보기",
   },
@@ -211,16 +211,26 @@ export default function Page() {
 
             <div className="hero__side reveal">
               <div className="hero-note tilt-card">
-                <p className="panel-label" />
-                <p />
+                <p className="panel-label">VANTAGE POINT</p>
+                <p className="hero-note__lead">
+                  무엇을 보느냐보다, 어떻게 읽느냐.
+                </p>
+                <ul className="hero-note__list">
+                  {signals.map((signal) => (
+                    <li key={signal.label}>
+                      <span>{signal.label}</span>
+                      <strong>{signal.value}</strong>
+                    </li>
+                  ))}
+                </ul>
               </div>
             </div>
           </div>
 
           <div className="hero__footer">
             <p className="hero__body">
-              검정과 흰색 사이의 강한 대비, 얇은 라인, 큰 타이포, 마우스 반응형
-              조명 효과로 채널의 인상을 더 선명하게 다듬은 버전입니다.
+              따뜻한 크림 바탕, 딥그린 잉크, 고대비 세리프 타이포와 절제된
+              인터랙션으로 채널의 인상을 차분하고 선명하게 다듬은 버전입니다.
             </p>
             <div className="hero__actions">
               <a
